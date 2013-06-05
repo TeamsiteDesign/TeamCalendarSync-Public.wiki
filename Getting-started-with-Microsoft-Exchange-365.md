@@ -1,0 +1,5 @@
+- Setup your account
+- Purchase Exchange licenses
+- Create users and assign licenses
+- Login to webmail
+- Create a secondary calendar and share with others!

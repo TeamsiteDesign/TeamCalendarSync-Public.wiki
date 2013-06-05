@@ -1,3 +1,3 @@
-Welcome to the teamsitecalendarsync-public wiki!
+Welcome to the Teamsite Calendar Sync wiki!
 
 [[About]]

@@ -1,0 +1,1 @@
+Teamsite Calendar Sync integrates the build in Android calendar with a shared Outlook calendar hosted on Microsoft Online.

@@ -1,0 +1,1 @@
+See [[Creating a Shared Calendar]] for more information on setting permissions.

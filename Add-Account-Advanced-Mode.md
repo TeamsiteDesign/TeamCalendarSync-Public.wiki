@@ -8,7 +8,8 @@
 
 4. Click "Autodiscover".  The app will attempt to Autodiscover your Outlook Exchange Web Services Url.
 
-5. 
-3. Click "Next".
-4. The app will attend to "Autodiscover" your settings.  See [[Configuring your DNS for Autodiscover]] for help setting up Autodiscover.
-5. A button is available to return to [Simple Mode](Add Account)
+5. If Autodiscover fails, you can enter your EWS Url manually.  The EWS Url for the default setup is https://outlook.office365.com/EWS/Exchange.asmx.
+
+6. Click "Next".
+
+7. A button is available to return to [Simple Mode](Add Account)

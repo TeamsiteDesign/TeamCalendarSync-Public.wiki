@@ -6,4 +6,4 @@
 
 3. Push "Finish" to save your changes.
 
-*Note: changing your password does NOT change you Outlook password.  The purpose of this screen is to allow you to update your password on the Android side.  Most Outlook password policies automatically expire passwords after some time (i.e., every three months) and require you to set a new password.  Every time you change your Outlook password you would need to also change your password in the Android app.
+*Note: this change password screen does NOT change you password in Outlook.  Rather, the purpose of this screen is to allow you to update your password on the Android side.  Most Outlook password policies automatically expire your password after some time (i.e., every three months) and require you to set a new password.  Every time you change your password in Outlook you would need to also change your password in the Android app to match.

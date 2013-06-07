@@ -10,6 +10,6 @@
 
 5. If Autodiscover fails, you can enter your EWS Url manually.  The EWS Url for the default setup is https://outlook.office365.com/EWS/Exchange.asmx.
 
-6. Click "Next".
+6. Click "Next" to continue to [[Add Calendar]]
 
 7. A button is available to return to [Simple Mode](Add Account)

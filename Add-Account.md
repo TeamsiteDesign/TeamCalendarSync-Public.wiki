@@ -1,4 +1,4 @@
-![Add Account](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/add_calendar_wizard_1.png)
+![Add Account](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/add_account_simple_wizard.png)
 
 1. Enter your Exchange 365 email address.
 2. Enter your Exchange 365 password.

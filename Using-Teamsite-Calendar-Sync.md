@@ -1,7 +1,9 @@
 Teamsite Calendar Sync will sync events on your Android with events on an Exchange 365 calendar.
 
-[[Add Calendar Wizard]]
+[[Add Calendar Account]]
 
-[[Edit Calendar Wizard]]
+[[Add Calendar]]
+
+[[Edit Calendar]]
 
 [[Change Password]]

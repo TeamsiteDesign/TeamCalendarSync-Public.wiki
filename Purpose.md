@@ -7,4 +7,4 @@ When you add your Outlook 365 account to your Android phone only your MAIN calen
 Gmail accounts naturally sync primary and secondary calendars with your Android.  Which makes it very convenient to setup a secondary shared calendar in a Gmail account and have it sync with your phone.  However,  this does not happen with a Microsoft Exchange account!  
 
 ### Solution: TeamsiteCalendarSync
-Teamsite Calendar Sync will grab those secondary calendars for you!  The application is secure and highly configurable.
+Teamsite Calendar Sync will grab those secondary calendars for you!  The application is secure and highly configurable.  See [[Using Teamsite Calendar Sync] for screenshots and documentation.

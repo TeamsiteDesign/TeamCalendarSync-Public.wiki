@@ -1,4 +1,4 @@
-![Microsoft Office 365](https://github.com/blueleader07/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/images/Office_365.png)
+![Microsoft Office 365](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/Office_365.png)
 - Setup your account
 - Purchase Exchange licenses
 - Create users and assign licenses

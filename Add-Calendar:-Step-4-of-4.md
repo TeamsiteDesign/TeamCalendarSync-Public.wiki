@@ -2,4 +2,4 @@
 
 1. Optional: enter a name for your Android calendar.  This may be useful if you already have an android calendar setup that happens to have the same name as the shared calendar you are attempting to add.
 
-2. Push the "Finish" button to save and kick of the first sync.
+2. Press the "Finish" button to save and kick of the first sync.

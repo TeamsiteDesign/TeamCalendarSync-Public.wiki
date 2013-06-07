@@ -7,3 +7,5 @@ Teamsite Calendar Sync integrates the build in Android calendar with a shared Ou
 [[Creating a Shared Calendar]]
 
 [[Using Teamsite Calendar Sync]]
+
+[[Support]]

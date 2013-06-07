@@ -1,3 +1,6 @@
+This all started as an effort to resolve an issue for a client of mine.  The issue was the team was using a Shared Calendar and wanted it synced to their Android phones.  I could not find a solution to this problem anywhere, so I built my own!
+
+### Build in "Corporate Account" only syncs primary calendar
 When you add your Outlook 365 account to your Android phone only your MAIN calendar will show up synced with your phone.  Secondary calendars do not show up.  Teamsite Calendar Sync will grab those secondary calendars for you!
 
 ### Gmail works but Microsoft Exchange does not?

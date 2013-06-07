@@ -5,3 +5,5 @@
 2. Select the Android calendar color.
 
 3. Push "Finish" to save the start your first sync!
+
+*Note: The calendar permissions are retrieved from Outlook and set automatically.  If you need to adjust calendar permissions you should do this from outlook.  The remove and re-add the calendar in the app.

@@ -1,5 +1,5 @@
 ![Add Account](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/add_calendar_wizard_2.png)
 
-1. Enter the email address of the owner of the Shared Calendar.  If you are the owner you can leave this blank.
+1. The app will search for calendars.  If calendars are found, select the desired calendar from the dropdown.  If no calendars are found, you need to adjust the owner email address on the previous screen OR you may have a permissions issue on the shared calendar.  See bla bla.
 
-2. Click "Next" to continue to [[Add Calendar: Step 2 of 4]]
+2. Click "Next" to continue to [[Add Calendar: Step 3 of 4]]

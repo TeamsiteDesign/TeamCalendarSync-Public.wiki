@@ -4,4 +4,6 @@ Teamsite Calendar Sync integrates the build in Android calendar with a shared Ou
 
 [[Configuring your DNS for Autodiscover]]
 
+[[Creating a Shared Calendar]]
+
 [[Using the Teamsite Calendar Sync Android Application]]

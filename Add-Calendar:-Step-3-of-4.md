@@ -1,5 +1,5 @@
-![Add Account](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/add_calendar_wizard_3.png)
+![Add Calendar: Step 3 of 4](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/add_calendar_wizard_3.png)
 
 1. Optional: enter a name for your Android calendar.  This may be useful if you already have an android calendar setup that happens to have the same name as the shared calendar you are attempting to add.
 
-2. Click "Next" to continue to [[Add Calendar: Step 4 of 4]]
+2. Push "Next" to continue to [[Add Calendar: Step 4 of 4]]

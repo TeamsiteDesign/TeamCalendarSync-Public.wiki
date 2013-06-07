@@ -1,5 +1,9 @@
 ![Edit Calendar](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/update_calendar_wizard_1.png)
 
-1. Enter the email address of the owner of the Shared Calendar.  If you are the owner you can leave this blank.
+1. Select the sync frequency.
 
-2. Push "Finish" to save your changes.
+2. Select the Android calendar color.
+
+3. Push "Finish" to save the start your first sync!
+
+*Note: The calendar permissions are retrieved from Outlook and set automatically.  If you need to adjust calendar permissions you should do this from outlook.  The remove and re-add the calendar in the app.

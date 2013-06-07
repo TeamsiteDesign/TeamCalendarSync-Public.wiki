@@ -1,6 +1,5 @@
-Welcome to the Teamsite Calendar Sync wiki!
-
-[[About]]
+## Overview
+Teamsite Calendar Sync integrates the build in Android calendar with a shared Outlook calendar hosted on Microsoft Online.
 
 [[Microsoft Exchange 365]]
 

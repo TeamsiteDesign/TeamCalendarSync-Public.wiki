@@ -2,4 +2,6 @@
 
 1. Select the sync frequency.
 
-2. Press the "Finish" button to save and kick of the first sync.
+2. Select the Android calendar color.
+
+3. Push "Finish" to save the start your first sync!

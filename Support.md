@@ -1,0 +1,14 @@
+Support for TeamsiteCalendarSync is provided by me, the developer, Sean McKeon.
+
+
+
+The best way to have your issues looked at and resolved is to create a new issue in this GitHub project.
+
+Alternatively, you can send an email to [support@teamsitecalendarsync.com](mailto:support@teamsitecalendarsync.com).
+
+I will try to respond as quickly as I can!  Continuing to improve the app is something I fully intend to do as time allows.
+
+Thank you for making my application development a success!
+
+- Sean McKeon
+

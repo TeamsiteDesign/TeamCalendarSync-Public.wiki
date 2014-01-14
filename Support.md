@@ -1,4 +1,4 @@
-Support for Teamsite Calendar Sync is provided by me, the developer, Sean McKeon.
+Support for Team Calendar Sync is provided by me, the developer, Sean McKeon.
 
 ![Add Account](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/profile_pic.jpg)
 

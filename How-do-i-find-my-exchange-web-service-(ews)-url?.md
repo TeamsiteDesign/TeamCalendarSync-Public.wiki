@@ -9,4 +9,4 @@ https://mail.yourcompany.com/owa
 Then the EWS Url will be:
 https://mail.yourcompany.com/ews/Exchange.asmx
 
-Be sure to enter the full EWS Url into Teamsite Calendar Sync when setting up via Advanced Mode (including the https://)
+Be sure to enter the full EWS Url into Team Calendar Sync when setting up via Advanced Mode (including the https://)

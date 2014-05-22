@@ -1,0 +1,3 @@
+[[My accounts disappear when I reboot or update my Android device]]
+
+[[I can only see the owner's primary calendar when setting up Team Calendar Sync]]

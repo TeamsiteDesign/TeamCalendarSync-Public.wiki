@@ -12,8 +12,11 @@ Here's what Team Calendar Sync needs for permissions:
 
 ### 2. Folder Structure
 Team Calendar Sync will find a primary calendar and any children of the primary calendar.  This is the structure that Microsoft forces you to use when you created calendars in Outlook Web App.  Outlook Desktop App (like Outlook 2010) allows a bit more flexibility and can be problematic.  The correct structure is as follows:
--- Calendar (parent)
----- On Call (child)
+
+* * Calendar (parent)
+
+* * On Call (child)
+
 
 I've attached  a screenshot of how this looks in Outlook 2010.
 Other users have had success moving their calendars to fit this structure.

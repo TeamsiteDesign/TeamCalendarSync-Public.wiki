@@ -1,4 +1,5 @@
 **This issue effects SOME users.  Most do not experience this issue.**
+
 This issue is caused by an Android bug (not Team Calendar Sync).
 
 The issue causes your Team Calendar Sync accounts / calendars to disappear when your device restarts or updates.  I have published a free app that fixes the issue for those who experience it.  The free app is call "Team Calendar Sync Workaround".  Once you have the free app installed your accounts will no longer disappear.

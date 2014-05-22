@@ -1,7 +1,3 @@
-**Solution:**
-
-Download the free app Team Calendar Sync Workaround
-
 **Explanation**
 
 This issue is caused by an Android bug (not Team Calendar Sync).
@@ -17,3 +13,6 @@ Not all devices are affected, however; it depends on your version of Android and
 There is more information on the free app page here:
 https://play.google.com/store/apps/details?id=com.teamsite.android.calendar.workaround.generated
 ​
+**Solution:**
+
+Download the free app Team Calendar Sync Workaround

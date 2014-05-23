@@ -7,14 +7,16 @@ Team Calendar Sync is an Android app that syncs an Exchange calendar with an And
 
 [[System Requirements]]
 
-[[Microsoft Exchange 365]]
-
-[[Configuring your DNS for Autodiscover]]
-
-[[Creating a Shared Calendar]]
-
 [[FAQs]]
 
 [[Common Issues]]
 
 [[Support]]
+
+# More Helpful Information
+
+[[Microsoft Exchange 365]]
+
+[[Configuring your DNS for Autodiscover]]
+
+[[Creating a Shared Calendar]]

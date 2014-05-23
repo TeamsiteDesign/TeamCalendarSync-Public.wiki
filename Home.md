@@ -8,7 +8,7 @@ Team Calendar Sync integrates the default Android calendar with a shared Outlook
 
 [[Creating a Shared Calendar]]
 
-[[Using Team Calendar Sync]]
+[[User Guide]]
 
 [[Support]]
 

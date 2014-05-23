@@ -13,7 +13,7 @@ Team Calendar Sync is an Android app that syncs an Exchange calendar with an And
 
 [[Support]]
 
-# More Helpful Information
+## More Helpful Information
 
 [[Microsoft Exchange 365]]
 

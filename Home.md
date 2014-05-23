@@ -1,5 +1,5 @@
 Team Calendar Sync syncs an Exchange calendar with an Android calendar.
- hosted on Microsoft Office 365.  [Why is this important?](https://github.com/blueleader07/TeamsiteCalendarSync-Public/wiki/Purpose)
+[Why is this important?](https://github.com/blueleader07/TeamsiteCalendarSync-Public/wiki/Purpose)
 
 ![Team Calendar Sync Logo](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/logo.png)
 

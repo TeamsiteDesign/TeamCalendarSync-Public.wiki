@@ -1,9 +1,6 @@
-Team Calendar Sync will sync events on your Android with events on an Exchange 365 calendar.
+A user guide is available in multiple formats.
 
-[[Add Account]]
+[PDF](https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/pdf/TeamCalendarSyncUserGuide.pdf)
 
-[[Add Calendar]]
+[HTML](http://htmlpreview.github.io/?https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/html/TeamCalendarSyncUserGuide.html)
 
-[[Edit Calendar]]
-
-[[Change Password]]

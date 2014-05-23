@@ -13,8 +13,8 @@ Team Calendar Sync is an Android app that syncs an Exchange calendar with an And
 
 [[Creating a Shared Calendar]]
 
-[[Support]]
-
 [[FAQs]]
 
 [[Common Issues]]
+
+[[Support]]

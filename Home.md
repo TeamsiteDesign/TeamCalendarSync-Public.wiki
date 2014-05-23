@@ -1,3 +1,6 @@
+## Documentation
+
+### Overview
 Team Calendar Sync is an Android app that syncs an Exchange calendar with an Android calendar.
 [Why is this important?](https://github.com/blueleader07/TeamsiteCalendarSync-Public/wiki/Purpose)
 

@@ -1,5 +1,6 @@
-## Documentation
 ![Team Calendar Sync Logo](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/logo.png)
+
+## Documentation
 
 [[Purpose]]
 

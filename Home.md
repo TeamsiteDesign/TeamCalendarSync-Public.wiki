@@ -12,6 +12,10 @@
 
 [[Common Issues]]
 
+## Support
+
+[Issues](https://github.com/TeamsiteDesign/TeamCalendarSync-Public/issues)
+
 [[Support]]
 
 ## More Helpful Information

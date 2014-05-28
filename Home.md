@@ -10,7 +10,7 @@
 
 [[FAQs]]
 
-[[Common Setup Issues]]
+[[Known Issues]]
 
 ## Support
 

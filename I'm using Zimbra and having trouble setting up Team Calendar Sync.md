@@ -1,6 +1,11 @@
-Zimbra will not work with Team Calendar Sync.
+**What is Zimbra?:**
+For those of you not familiar with Zimbra, it's an mail server that mimics Exchange.
+
+**Will it work with Team Calendar Sync?**
+Zimbra will **not** work with Team Calendar Sync.
 Team Calendar Sync only supports Microsoft Exchange 2007, 2010, 2013, and 365.​
 
+**Why won't Zimbra work with Team Calendar Sync?**
 Zimbra does not provide Exchange Web Services, which is the API that Team Calendar Sync uses to communicate with Exchange.  The app cannot work without Exchange Web Services.
 
 **Refund**

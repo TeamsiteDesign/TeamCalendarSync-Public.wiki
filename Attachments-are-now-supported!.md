@@ -1,4 +1,4 @@
-### As of version 3.4.1 published to Google and Amazon stored on 9/27/2014, Attachments are supported.
+### Attachments are supported as of version 3.4.1, which was published to the Google Play and Amazon App stores on 9/27/2014.
 
 The Android calendar DOES NOT support attachments natively; so I had to use a bit of a workaround.
 You'll notice that all events that have one or more attachments will now have an "Attachments" section appended to the event description.

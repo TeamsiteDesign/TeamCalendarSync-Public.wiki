@@ -9,8 +9,12 @@ Here's what Team Calendar Sync needs for permissions:
 
 * On Call (owner needs to share "Full Details" with your account)
 
+### 2. Folder Visibility
+Double check the primary calendar permissions.  Make sure “Folder visible” is checked for the user. The following is a screenshot from Outlook 2010:
 
-### 2. Folder Structure
+​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/html/images/image15.png)
+
+### 3. Folder Structure
 Team Calendar Sync will find a primary calendar and any children of the primary calendar.  This is the structure that Microsoft forces you to use when you created calendars in Outlook Web App.  Outlook Desktop App (like Outlook 2010) allows a bit more flexibility and can be problematic.  The correct structure is as follows:
 
 * Calendar (parent)
@@ -22,4 +26,4 @@ I've attached  a screenshot of how this looks in Outlook 2010.
 Other users have had success moving their calendars to fit this structure.
 
 ​​
-​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/html/images/image15.png)
+​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/html/images/OutlookFolderList.png)

@@ -22,6 +22,8 @@
 
 [[Contact Support]]
 
+[[Refunds]]
+
 ## More Helpful Information
 
 [[Microsoft Exchange 365]]

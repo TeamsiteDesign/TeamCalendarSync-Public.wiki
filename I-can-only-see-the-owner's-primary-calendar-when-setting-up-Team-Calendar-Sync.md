@@ -10,6 +10,7 @@ Here's what Team Calendar Sync needs for permissions:
 * On Call (owner needs to share "Full Details" with your account)
 
 **Simply stated:**
+
 If you are trying to sync with the **primary calendar**, you need the following permissions:
 - At least "Full Details" to the **primary calendar**
 

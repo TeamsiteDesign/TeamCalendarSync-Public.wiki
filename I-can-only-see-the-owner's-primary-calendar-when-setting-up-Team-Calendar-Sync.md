@@ -9,6 +9,14 @@ Here's what Team Calendar Sync needs for permissions:
 
 * On Call (owner needs to share "Full Details" with your account)
 
+**Simply stated:**
+If you are trying to sync with the **primary calendar**, you need the following permissions:
+- At least "Full Details" to the **primary calendar**
+
+If you are trying to sync with a **secondary calendar** you need the following permissions:
+- At least "Availability Only" to the **primary calendar**
+- At least "Full Details" to the **secondary calendar**.
+
 ### 2. Folder Visibility
 Double check the primary calendar permissions.  Make sure “Folder visible” is checked for the user. The following is a screenshot from Outlook 2010:
 

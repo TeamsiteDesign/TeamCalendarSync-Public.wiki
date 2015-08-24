@@ -6,3 +6,7 @@ https://support.google.com/googleplay/contact/apps_refunds_payments_issues/
 
 ### Amazon
 Amazon does not have a refund policy.  You would need to contact their support team to request a refund.
+
+### Apple
+There are multiple ways to request a refund with Apple, all of which are outlined here:
+http://www.imore.com/how-to-get-refund-itunes-app-store

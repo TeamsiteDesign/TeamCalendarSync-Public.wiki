@@ -5,3 +5,5 @@
 [[Event Categories are not syncing]]
 
 [[I'm using Zimbra and having trouble setting up Team Calendar Sync]]
+
+[[400 Error returned from Exchange]]

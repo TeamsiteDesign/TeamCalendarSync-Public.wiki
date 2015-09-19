@@ -1,5 +1,13 @@
 A user guide is available in multiple formats.
 
-<a href="https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/pdf/TeamCalendarSyncUserGuide.pdf?raw=true">PDF</a>
+## Android
 
-<a href="http://htmlpreview.github.io/?https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/html/TeamCalendarSyncUserGuide.html" target="_blank">HTML</a>
+<a href="https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/android/pdf/TeamCalendarSyncUserGuide.pdf?raw=true">PDF</a>
+
+<a href="http://htmlpreview.github.io/?https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/android/TeamCalendarSyncUserGuide.html" target="_blank">HTML</a>
+
+## iOS
+
+<a href="https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/ios/pdf/TeamCalendarSyncUserGuide.pdf?raw=true">PDF</a>
+
+<a href="http://htmlpreview.github.io/?https://github.com/TeamsiteDesign/TeamsiteCalendarSync-Public/blob/master/TeamsiteCalendarSync-Public/ios/TeamCalendarSyncUserGuide.html" target="_blank">HTML</a>

@@ -18,7 +18,7 @@
 
 ## Support
 
-[Issue Tickets]]
+[[Issue Tickets]]
 
 [[Contact Support]]
 

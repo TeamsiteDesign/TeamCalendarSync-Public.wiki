@@ -18,7 +18,7 @@
 
 ## Support
 
-[Issue Tickets](https://github.com/TeamsiteDesign/TeamCalendarSync-Public/issues)
+[Issue Tickets]]
 
 [[Contact Support]]
 

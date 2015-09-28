@@ -4,7 +4,7 @@ A "400" error appears in Team Calendar Sync
 ## Solution:
 You need to download the latest version of Team Calendar Sync.
 - 3.8.2 for Android
-- 1.1.2 for iOS (currently pending approval by Apple, usually takes 5+ days)
+- 1.1.2 for iOS (currently pending approval by Apple, I will update this wiki when it's available)
 
 The 400 error is caused by an Office 365 bug.  I've [reported the issue to Microsoft](https://community.office365.com/en-us/f/158/p/410299/1017357#1017357) and am waiting for them to fix it.  In the meantime I came up with a temporary solution that avoids the 400 bug (see details below)
  

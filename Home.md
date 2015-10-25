@@ -26,7 +26,7 @@
 
 ## More Helpful Information
 
-[[Microsoft Exchange 365]]
+[[Office 365]]
 
 [[Configuring your DNS for Autodiscover]]
 

@@ -35,4 +35,4 @@ I've attached  a screenshot of how this looks in Outlook 2010.
 Other users have had success moving their calendars to fit this structure.
 
 ​​
-​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/android/images/image23.png)
+​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/android/images/image24.png)

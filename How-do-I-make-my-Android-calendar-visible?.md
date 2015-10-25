@@ -6,10 +6,10 @@ To check if your android calendar is visible:
 
 3. Select "Calendars to display" from the popup menu.
 
-![Calendar Visibility 1](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/calendar_visibility_1.png)
+![Calendar Visibility 1](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/android/images/image02.png)
 
 
 4 Make sure that the desired calendars are "checked".  Events from unchecked calendars will not be displayed.
 
 
-![Calendar Visibility 2](https://raw.github.com/blueleader07/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/calendar_visibility_2.png)
+![Calendar Visibility 2](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/android/images/image14.png)

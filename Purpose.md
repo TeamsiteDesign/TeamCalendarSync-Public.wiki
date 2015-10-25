@@ -1,8 +1,17 @@
-Team Calendar Sync allows you to sync Exchange calendars with your Android or iOS device. 
-Exchange accounts are typically used with an Outlook application, such as Outlook 2010 or Outlook Web App.
+Did another user share an Outlook calendar with you that you want to sync with your Android or iOS device?  Perhaps it is not showing up even after setting up your Exchange account on your device?  Give Team Calendar Sync a try!  Team Calendar Sync is the solution for syncing those shared calendars when Android and iOS do not.
 
-Android has historically only synced one calendar from your Exchange account: your primary calendar.  Which is a problem if you have secondary and/or shared calendars.  Android 4.4 (KitKat) introduced support for secondary calendars, but does NOT support shared calendars. 
+System Requirements:
+* Works with Exchange 2007, 2010, 2013, and Office 365.
+* Android 2.3+
+* iOS 7.1+
 
-iOS will sync secondary calendars but does NOT sync shared calendars. 
+Limitations:
+* Public Folder calendars are not supported
+* Free hotmail / outlook.com accounts are not supported
 
-Team Calendar Sync is the solution for syncing your secondary calendars and shared calendars when your Android or iOS device does not support it.
+Other features
+* Works with your existing Calendar apps*
+* Supports event attachments (Android and iOS do not)
+* Allows you to pick and choose which calendar(s) you want to sync (rather than syncing ALL calendars).
+
+*Existing calendars include any calendar that uses shared calendar data.  Tested with Android Calendar, Samsung Calendar, Google Calendar for Android.  Tested with Calendar app for iPhone/iPad.

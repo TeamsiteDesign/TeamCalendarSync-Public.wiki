@@ -7,9 +7,11 @@ It will automatically be removed again by Team Calendar Sync before the event is
 
 There is a note that warns users not to edit the <!--Attachments --> section.  The reason not to edit this section is the code that removes this section during the push back to Exchange may have trouble finding it if it's been changed.  If it's not removed it would appear in Outlook.  We don't want this section getting back to Outlook because the links will not work outside of your Android device (the links are specific to the Team Calendar Sync application).  You are free to add text above or below the attachment section (I'd recommend staying above it for readability).
 
-Here's what it looks like.  You'll see the <!--Attachments --> section in the screenshot:
+Here's what it looks like.  You'll see the !--Attachments --! section in the screenshot:
 
 ![Android calendar event showing attachments](https://raw.githubusercontent.com/TeamsiteDesign/TeamCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/get_attachment_wizard_1.png)
+
+*Note: above screenshot is from the [Google Calendar](https://play.google.com/store/apps/details?id=com.google.android.calendar) app for Android.
 
 Clicking the link will open a new screen in Team Calendar Sync.
 The screen allows you to first "Download" the attachment.  

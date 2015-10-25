@@ -1,6 +1,5 @@
-* Android versions 2.3 - 5.1 are currently supported.
-* Exchange 365, Exchange 2013, Exchange 2010, and Exchange 2007 are all supported.
-* Publicly facing EWS (Exchange Web Service) Url.  
-    * If you have a publicly facing OWA (Outlook Web App) then you should also have a publicly facing Exchange Web Service Url.
-    * If your OWA Url is this: https://mail.mycompany.com/owa
-    * Then your EWS Url will be this: https://mail.mycompany.com/ews/Exchange.asmx
+* Exchange 2007, 2010, 2013 and 365 are all supported.
+* Android 2.3+ are supported.
+* iOS 7.1+ are supported.
+* Publicly facing Exchange Web Service Url.  
+    * If you have a publicly facing Outlook Web App then you should also have a publicly facing Exchange Web Service Url.

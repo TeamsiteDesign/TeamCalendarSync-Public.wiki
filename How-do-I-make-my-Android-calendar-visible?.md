@@ -4,7 +4,7 @@ To check if your android calendar is visible:
 
 2. Push the menu button to bring up the calendar popup menu.
 
-3. Select "Calendars to display" from the popup menu.
+3. Select "Calendars" or "Calendars to display" from the popup menu.
 
 ![Calendar Visibility 1](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/android/images/image02.png)
 

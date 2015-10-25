@@ -1,4 +1,4 @@
-Did another user share an Outlook calendar with you that you want to view and edit from your mobile device?  Perhaps it is not showing up even after setting up your Exchange account on your device?  Give Team Calendar Sync a try!  Team Calendar Sync is the solution for syncing those shared calendars when Android and iOS do not.
+Did another user share an Outlook calendar with you that you want to view and edit from your mobile phone or tablet?  Perhaps it is not showing up even after setting up your Exchange account on your device?  Give Team Calendar Sync a try!  Team Calendar Sync is the solution for syncing those shared calendars when Android and iOS do not.
 
 System Requirements:
 * Works with Exchange 2007, 2010, 2013, and Office 365.

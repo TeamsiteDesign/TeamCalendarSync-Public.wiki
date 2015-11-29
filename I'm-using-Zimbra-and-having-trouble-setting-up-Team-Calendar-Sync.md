@@ -11,3 +11,7 @@ Zimbra does not provide Exchange Web Services, which is the API that Team Calend
 **Refund**
 If you purchased Team Calendar Sync from the Google Play store you can request a refund here (for Amazon you would need to contact their customer support):​
 https://support.google.com/googleplay/contact/apps_refunds_payments_issues/
+
+**UPDATE**
+It looks like Zimbra 8.5 adds support for Exchange Web Services:
+https://blog.zimbra.com/2014/08/zimbra-collaboration-8-5-anytime-anywhere-device/

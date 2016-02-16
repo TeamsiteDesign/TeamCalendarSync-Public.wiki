@@ -1,6 +1,7 @@
 ## Purpose
 Sometimes it is helpful to recreate Exchange errors outside of Team Calendar Sync.  This tutorial will show you how to setup a SoapUI project for testing Exchange Web Services.
 
+## Getting Started
 (1) Download and install the open source (free) version of SoapUI: 
 https://www.soapui.org/downloads/latest-release.html
 

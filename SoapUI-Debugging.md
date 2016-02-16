@@ -1,16 +1,16 @@
 ## Purpose
 Sometimes it is helpful to recreate Exchange errors outside of Team Calendar Sync.  This tutorial will show you how to setup a SoapUI project for testing Exchange Web Services.
 
-1. Download and install the open source (free) version of SoapUI: 
+(1) Download and install the open source (free) version of SoapUI: 
 https://www.soapui.org/downloads/latest-release.html
 
-2. Open SoapUI.  Create a new Soap project by clicking the "SOAP button" 
+(2) Open SoapUI.  Create a new Soap project by clicking the "SOAP button" 
 
-3. Enter the Exchange Web Service WSDL Url (we are using Office 365 in this tutorial)
+(3) Enter the Exchange Web Service WSDL Url (we are using Office 365 in this tutorial)
 
-        ![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/soap_project_1.png)
+![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/soap_project_1.png)
 
-4. You will be prompted for your credentials.  You might need to enter them multiple times.  I had to enter them 3 times while creating this tutorial.
+(4) You will be prompted for your credentials.  You might need to enter them multiple times.  I had to enter them 3 times while creating this tutorial.
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/soap_project_2.png)
 

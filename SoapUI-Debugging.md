@@ -8,7 +8,7 @@ https://www.soapui.org/downloads/latest-release.html
 
 3. Enter the Exchange Web Service WSDL Url (we are using Office 365 in this tutorial)
 
-​    ![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/soap_project_1.png)
+        ![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/soap_project_1.png)
 
 4. You will be prompted for your credentials.  You might need to enter them multiple times.  I had to enter them 3 times while creating this tutorial.
 

@@ -26,7 +26,7 @@ https://www.soapui.org/downloads/latest-release.html
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/ews_request_2.png)
 
-(8) Paste in your XML request.  The XML you can get from the "Error Reports" within Team Calendar Sync.  If you have been working with support I might also provide you with some example XML.
+(8) Paste in your XML request.  The XML you can get from the "Error Reports" within Team Calendar Sync.  Support might also provide you with some XML.
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/ews_request_3.png)
 

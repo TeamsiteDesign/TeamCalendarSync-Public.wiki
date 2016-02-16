@@ -8,7 +8,7 @@ https://www.soapui.org/downloads/latest-release.html
 
 3. Enter the Exchange Web Service WSDL Url (we are using Office 365 in this tutorial)
 
-​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/soap_project_1.png)
+​    ![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/soap_project_1.png)
 
 4. You will be prompted for your credentials.  You might need to enter them multiple times.  I had to enter them 3 times while creating this tutorial.
 
@@ -22,16 +22,18 @@ https://www.soapui.org/downloads/latest-release.html
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/ews_request_1.png)
 
-7. Paste in your XML request.  The XML you can get from the "Error Reports" within Team Calendar Sync.  If you have been working with support I might also provide you with some example XML.
+7. Enter the Exchange Web Service Url as the endpoint.  I'm using the Office 365 endpoint in this tutorial.
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/ews_request_2.png)
 
-8. Setup your authentication for the request.
+7. Paste in your XML request.  The XML you can get from the "Error Reports" within Team Calendar Sync.  If you have been working with support I might also provide you with some example XML.
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/ews_request_3.png)
 
-9. Click the "Play" button to run the request.  The response XML will appear on the right side.
+8. Setup your authentication for the request.
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/ews_request_4.png)
+
+9. Click the "Play" button to run the request.  The response XML will appear on the right side.
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/soapui/ews_request_5.png)

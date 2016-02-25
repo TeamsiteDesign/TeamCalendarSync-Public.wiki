@@ -2,7 +2,7 @@ Here's how I setup ckHttp in my app.  There are probably still some more improve
 http://www.devahead.com/blog/2011/06/extending-the-android-application-class-and-dealing-with-singleton/
 
 ## MyApp.java
-First, I created a new class that extends Application: 
+First, I created a new class that extends Application.  This is needed to initialize the singleton. 
 ```
 package com.myapp;
 

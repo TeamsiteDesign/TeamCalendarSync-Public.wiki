@@ -1,6 +1,7 @@
 Here's how I setup ckHttp in my app.  There are probably still some more improvements I could make.  I only want to load up all the root certificates once, so I am using the Singleton pattern.  I followed this guide for setting up a Singleton in Android:
 http://www.devahead.com/blog/2011/06/extending-the-android-application-class-and-dealing-with-singleton/
 
+## MyApp.java
 First, I created a new class that extends Application: 
 ```
 package com.myapp;
@@ -28,7 +29,8 @@ public class TCSApplication extends Application {
 }
 ```
 
-CkTrustStore is the Singleton class I created that will handle loading the root certificates.
+## CkTrustStore.java
+CkTrustStore is the Singleton class I created that will handle loading the root certificates into a CkTrustedRoots object.  In my case I also needed to included a custom certificate in addition to the root cert, so I built it to accept a list of custom certificates.  It will load the root certificates and then any custom certificates you pass in.
 ```
 package com.myapp.singletons;
 
@@ -127,7 +129,8 @@ public class CkTrustStore {
 }
 ```
 
-I also have a helper class that will load up a custom root certificate that I've included within my app.
+## CkHelper.java
+This is a helper class that I do all of my UnlockComponents from.  It also has a couple methods that I use to build a list of CkCert objects from local resources.
 ```
 package com.myapp.ssl;
 
@@ -139,7 +142,6 @@ import com.chilkatsoft.CkHttp;
 import com.chilkatsoft.CkJavaKeyStore;
 import com.myapp.generated.R;
 
-import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
@@ -153,7 +155,7 @@ public class CkHelper {
 
     public static List<CkCert> getCustomCertificates(Context ctx){
         List<CkCert> customCertificates = new ArrayList<CkCert>();
-        customCertificates.add(buildCkCertWithResource(ctx, R.raw.msit_machine_auth_ca_2));
+        customCertificates.add(buildCkCertWithResource(ctx, R.raw.my_custom_ca));
         return customCertificates;
     }
 
@@ -170,18 +172,18 @@ public class CkHelper {
         return ckByteData;
     }
 
-    public static CkHttp getUnlockedHttp() throws IOException {
+    public static CkHttp getUnlockedHttp() throws Exception {
         CkHttp http = new CkHttp();
         if (!http.UnlockComponent(TRIAL_UNLOCK_CODE)) {
-            throw new IOException("CkHttp is locked... check chilkat license");
+            throw new Exception("CkHttp is locked... check chilkat unlock code");
         }
         return http;
     }
 
-    public static CkJavaKeyStore getUnlockedKeyStore() throws TrustException {
+    public static CkJavaKeyStore getUnlockedKeyStore() throws Exception {
         CkJavaKeyStore ckJavaKeyStore = new CkJavaKeyStore();
         if (!ckJavaKeyStore.UnlockComponent(TRIAL_UNLOCK_CODE)) {
-            throw new TrustException("CkJavaKeyStore is locked... check chilkat license");
+            throw new Exception("CkJavaKeyStore is locked... check chilkat unlock code");
         }
         return ckJavaKeyStore;
     }

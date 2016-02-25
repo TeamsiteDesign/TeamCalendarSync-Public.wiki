@@ -198,7 +198,7 @@ public class CkHelper {
 }
 ```
 ## Using the Singleton
-Here's how I use it:
+Here's how I use it.  I'm posting XML in my case.
 ```
 CkHttpRequest ckHttpRequest = new CkHttpRequest();
 ckHttpRequest.put_HttpVerb("POST");

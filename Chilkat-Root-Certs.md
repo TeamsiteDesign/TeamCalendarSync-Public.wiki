@@ -30,7 +30,7 @@ public class TCSApplication extends Application {
 ```
 
 ## CkTrustStore.java
-CkTrustStore is the Singleton class I created that will handle loading the root certificates into a CkTrustedRoots object.  In my case I also needed to included a custom certificate in addition to the root cert, so I built it to accept a list of custom certificates.  It will load the root certificates and then any custom certificates you pass in.
+CkTrustStore is a Singleton class I created that will handle loading the root certificates into a CkTrustedRoots object.  In my case I also needed to included a custom certificate in addition to the root cert, so I built it to accept a list of custom certificates.  It will load the root certificates and then any custom certificates you pass in.
 ```
 package com.myapp.singletons;
 

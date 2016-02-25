@@ -197,3 +197,18 @@ public class CkHelper {
     }
 }
 ```
+## Using the Singleton
+Here's how I use it:
+```
+CkHttpRequest ckHttpRequest = new CkHttpRequest();
+ckHttpRequest.put_HttpVerb("POST");
+ckHttpRequest.put_Path(path);
+ckHttpRequest.LoadBodyFromString(postBody, "UTF-8");
+ckHttpRequest.put_ContentType("text/xml");
+
+CkHttp http = CkHelper.getUnlockedHttp();
+CkTrustStore.getInstance().getCkTrustedRoots();
+http.put_RequireSslCertVerify(true);
+http.CloseAllConnections();
+http.SynchronousRequest(host, port, true, ckHttpRequest);
+```

@@ -200,9 +200,13 @@ public class CkHelper {
 ## Using the Singleton
 Here's how I use it.  I'm posting XML in my case.
 ```
+String postBody = "YOUR POST XML / JSON / WHATEVER";
+String postUrl = "https://yourdomain.com";
+Url url = new Url(postUrl);
+
 CkHttpRequest ckHttpRequest = new CkHttpRequest();
 ckHttpRequest.put_HttpVerb("POST");
-ckHttpRequest.put_Path(path);
+ckHttpRequest.put_Path(url.getPath());
 ckHttpRequest.LoadBodyFromString(postBody, "UTF-8");
 ckHttpRequest.put_ContentType("text/xml");
 

@@ -18,7 +18,7 @@ Mark one of your iCloud calendars as your default calendar.  This has helped a c
 ## 4: Restart
 At this point it can't hurt to restart your device.  This will clear any existing activity.
 
-## 5: Restart
+## 5: Remove and Re-add Your Calendar
 After restarting, open "Team Calendar Sync" and remove and re-add your calendar as follows:
 1. Navigate to "Menu" -> "Accounts" -> your account -> "Calendars" -> your calendar -> "Remove Calendar"
 2. Push "OK" to confirm that you want to remove the calendar.

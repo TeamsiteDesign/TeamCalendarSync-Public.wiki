@@ -20,10 +20,11 @@ At this point it can't hurt to restart your device.  This will clear any existin
 
 ## 5: Remove and Re-add Your Calendar
 After restarting, open "Team Calendar Sync" and remove and re-add your calendar as follows:
+
 1. Navigate to "Menu" -> "Accounts" -> your account -> "Calendars" -> your calendar -> "Remove Calendar"
 2. Push "OK" to confirm that you want to remove the calendar.
 3. After removing the calendar you should be back on the "Calendars" screen.  Push "+" to start the "Add Calendar" process.
-4. Complete the process to add your calendar again.  This time the calendar should be created without any issues.  You should be able to watch it sync from the Calendar view:
+4. Complete the process to add your calendar again.  This time the calendar should be created without any issues.  You should be able to watch it sync from the Calendar view.
 
 ​![](https://raw.githubusercontent.com/TeamsiteDesign/TeamsiteCalendarSync-Public/master/TeamsiteCalendarSync-Public/images/ios_settings_syncing.png)
 

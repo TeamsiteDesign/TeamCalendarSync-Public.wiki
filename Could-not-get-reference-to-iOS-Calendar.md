@@ -1,4 +1,4 @@
-This issue occurs when Team Calendar Sync cannot access your iOS Calendar data.  
+This issue occurs when Team Calendar Sync cannot access your iOS Calendar data.  Follow the steps below to fix the issue.
 
 ## 1: Check App Permissions
 Check your iOS Settings to make sure you have allowed Team Calendar Sync access to your calendar.
